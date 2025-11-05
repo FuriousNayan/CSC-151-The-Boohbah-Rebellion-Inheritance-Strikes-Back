@@ -6,8 +6,11 @@ public class Poombah extends SupremeBoohbah{
     }
 
     @Override
-    public void command(){   
-        
+    public void command(){        
         System.out.println("Poombah says: Lets all take a deep breath.");
+    }
+
+    public void command(String msgOne, String msgTwo){
+        
     }
 }
