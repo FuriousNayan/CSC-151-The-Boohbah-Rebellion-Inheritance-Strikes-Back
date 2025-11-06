@@ -3,7 +3,7 @@ public class SupremeBoohbah{
 
     public SupremeBoohbah(){
         name = "Zing Zing Zingbah";
-        System.out.print("SupremeBoohbah awakens!");
+        System.out.println("SupremeBoohbah awakens!");
     }
 
     public void command(){

@@ -7,7 +7,6 @@ public class Jumbah extends SupremeBoohbah{
 
     @Override
     public void command(){   
-        super.command("...");
-        System.out.println("Jumbah shouts: No more orders!");
+        super.command("Jumbah shouts: No more orders!");
     }
 }
