@@ -2,14 +2,15 @@ public class SupremeBoohbah{
     protected String name;
 
     public SupremeBoohbah(){
-        name = "Zing Zing Zingbah";
-        System.out.println("SupremeBoohbah awakens!");
+        this.name = "Zing Zing Zingbah";
+        System.out.println("SupremeBoohbah awakens! All must obey " + name + "!");
     }
 
     public void command(){
-        System.out.println("All must obey Zing Zing Zingbah!");
+        System.out.println("All must obey " + name + "!");
     } 
 
+    
     public void command(String newMsg){
         System.out.println(newMsg);
     }

@@ -1,12 +1,12 @@
 public class Jumbah extends SupremeBoohbah{
     public Jumbah(){
         super();
-        name = "Jumbah";
-        System.out.println("Jumbah refuses to kneel!");
+        this.name = "Jumbah";
+        System.out.println(name + " refuses to kneel!");
     }
 
     @Override
     public void command(){   
-        super.command("Jumbah shouts: No more orders!");
+        super.command(name + " shouts: No more orders!");
     }
 }

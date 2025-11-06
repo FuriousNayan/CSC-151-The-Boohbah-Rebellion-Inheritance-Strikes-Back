@@ -1,20 +1,20 @@
 public class Jingbah extends SupremeBoohbah{
     public Jingbah(){
         super();
-        name = "Jingbah";
-        System.out.println("Jingbah seeks harmony between Supreme and Rebels");
+        this.name = "Jingbah";
+        System.out.println(name + " seeks harmony between Supreme and Rebels \n");
     }
 
     @Override
     public void command(){        
-        System.out.println("Jingbah says: Lets all take a deep breath.");
+        System.out.println(name + " says: Lets all take a deep breath.");
     }
 
     public void command(String msgOne, boolean whisper){
         if(whisper){
-            System.out.println("Jingbah whispers: " + msgOne.toLowerCase());
+            System.out.println(name + " softly says: " + msgOne.toLowerCase());
         } else {
-            System.out.println("Jingbah shouts: " + msgOne.toUpperCase());
+            System.out.println(name + " shouts: " + msgOne.toUpperCase());
         }
     }
 }

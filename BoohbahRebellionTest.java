@@ -7,7 +7,7 @@ public class BoohbahRebellionTest{
             boohbah.command(); 
         }
         System.out.println("\n--- Overloaded Commands ---");
-        boohbahs[0].command("Everyone, stand down!");
-        ((Jingbah) boohbahs[3]).command("Jingbah softly says: Please, no fighting!", true); 
+        boohbahs[0].command(boohbahs[0].name + " says: Everyone, stand down!");
+        ((Jingbah) boohbahs[3]).command("Please, no fighting!", true); 
     }
 }
